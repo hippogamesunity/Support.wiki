@@ -1,9 +1,9 @@
 # FAQ
 ### No eyes in builds
-Make sure you've set **Auto Graphic API** (Player Settings).
+Set **Auto Graphic API** from Player Settings.
 
 ### No UI in builds
-Make sure **Atlases/UI** is included in builds.
+Include **Atlases/UI** to builds.
 
 ### Could not load file or assembly (HeroEditor.dll, HeroEditor.Common)
 Update Unity. Set **Scripting Backend = IL2CPP** and choose **.NET 4.x**.
