@@ -5,6 +5,9 @@ Make sure you've set **Auto Graphic API** (Player Settings).
 ### No UI in builds
 Make sure **Atlases/UI** is included in builds.
 
+### Could not load file or assembly (HeroEditor.dll, HeroEditor.Common)
+Update Unity. Set **Scripting Backend = IL2CPP** and choose **.NET 4.x**.
+
 ### Issues with Newtonsoft.Json
 Make sure **Newtonsoft.Json.dll** is included in builds. Is this package is already included from Package Manager, simply exclude **Newtonsoft.Json.dll** from builds.
 
